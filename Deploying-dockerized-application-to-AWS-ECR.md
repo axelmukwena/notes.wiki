@@ -1,6 +1,8 @@
 
 Resource reference: https://www.youtube.com/watch?v=3Pk4Cma04pU&ab_channel=ScalableScripts
 
+### Deploying
+
 1. Build image
   
    ```shell      
